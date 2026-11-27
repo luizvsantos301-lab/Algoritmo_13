@@ -6,7 +6,7 @@ fun main() {
 
     if (entrada != null) {
         // Conversão de graus para radianos
-        val rang = Math.toRadians(entrada)
+        val rang = entrada * PI / 180.0
 
         // Funções principais
         val seno = sin(rang)
